@@ -10,7 +10,7 @@ namespace TimskiRad
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Dobrodosli!");
+            Console.WriteLine("Dobrodosli na kurs C#!");
             Console.WriteLine("Cambridge Code");
             Console.ReadKey();
         }
